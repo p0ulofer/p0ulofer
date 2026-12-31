@@ -19,13 +19,6 @@
 
 I'm a Computing student at IFPE (Federal Institute of Pernambuco), interested in software development, cybersecurity and emerging technologies.
 
-- Currently pursuing a degree in Computing at IFPE.
-- Experience with software development and software quality assurance.
-- Working with backend development, APIs and database integration.
-- Interested in cybersecurity, network intrusion detection and threat analysis.
-- Exploring Machine Learning and Artificial Intelligence applied to real-world problems.
-
-
 ### Areas of Interest
 
 - Backend Development
