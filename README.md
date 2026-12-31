@@ -25,29 +25,6 @@ I'm a Computing student at IFPE (Federal Institute of Pernambuco), interested in
 - Interested in cybersecurity, network intrusion detection and threat analysis.
 - Exploring Machine Learning and Artificial Intelligence applied to real-world problems.
 
-#
-
-### Experience & Projects
-
-**PET-IDS — Intelligent Intrusion Detection System**
-
-- Contributing to the development of an intelligent network intrusion detection system.
-- Working with Machine Learning models and network traffic analysis.
-- Exploring the integration of Suricata, Redis Streams and AI-based threat detection.
-
-**RiskRadar — Mobile Application**
-
-- Developing a mobile application focused on traffic accident analysis.
-- Working with geospatial data, OpenStreetMap and data visualization.
-- Using React Native and Expo.
-
-**Ranggo — Family Farming Platform**
-
-- Contributing to the development of a platform focused on family farming.
-- Working with frontend development, API testing and software quality assurance.
-- Performing functional and regression testing to improve software reliability.
-
-#
 
 ### Areas of Interest
 
