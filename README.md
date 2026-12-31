@@ -37,12 +37,16 @@ I'm a Computing student at IFPE (Federal Institute of Pernambuco), interested in
 #
 
 ### Connect With Me
-
 <p align="left">
   <a href="https://github.com/p0ulofer">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <!-- Add your LinkedIn profile here -->
+  <a href="https://www.linkedin.com/in/paulo-fernandes-b55a41387/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:pfernandesof@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 #
